@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv
+.venv-*/
+.git
+.gitignore
+.claude/
+__pycache__/
+*.pyc
+*.pyo
+*.md

@@ -151,11 +151,19 @@ activemq-data/
 .env
 .envrc
 .venv
+.venv-*/
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Interview prep (private)
+docs/interview-prep.md
 
 # Spyder project settings
 .spyderproject
